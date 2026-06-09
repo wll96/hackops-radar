@@ -1,0 +1,26 @@
+H0 外部动作最短路径
+
+你现在只需要完成这 5 件事：
+
+1. 创建公开 GitHub 仓库：hackops-radar
+2. 把本地项目推上 GitHub
+3. 在 Vercel 导入这个仓库并部署
+4. 录 Demo 视频并拿到公开链接
+5. 打开 Devpost，用 h0-devpost-submission-packet.md 填表并提交
+
+你已经现成有的文件：
+
+- 提交表单成品：
+  artifacts/h0-devpost-submission-packet.md
+- 视频口播稿：
+  artifacts/h0-demo-voiceover-zh.txt
+- 提交源码归档：
+  artifacts/hackops-radar-submit-ready.zip
+
+你最后缺的 5 个真实值：
+
+- GitHub repository URL
+- Live project URL
+- Demo video URL
+- Vercel Team ID
+- Storage screenshot
